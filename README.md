@@ -1,2 +1,2 @@
-# ML_ABX3_dataset-
- An inorganic ABX3 perovskite dataset for target property prediction and classification using machine learning.
+# Machine learning for ABX3 perovskite materials discovery
+ Machine learning for properties prediction and classification of ABX3 perovskite materials.
